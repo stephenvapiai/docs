@@ -10804,6 +10804,9 @@
               }
             }
           },
+          "400": {
+            "description": "The id is not a uuid"
+          },
           "404": {
             "description": "Provider resource not found"
           }
@@ -10867,6 +10870,9 @@
               }
             }
           },
+          "400": {
+            "description": "The id is not a uuid"
+          },
           "404": {
             "description": "Provider resource not found"
           }
@@ -10929,6 +10935,9 @@
                 }
               }
             }
+          },
+          "400": {
+            "description": "The id is not a uuid"
           },
           "404": {
             "description": "Provider resource not found"
